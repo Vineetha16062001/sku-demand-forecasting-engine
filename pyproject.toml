@@ -1,0 +1,50 @@
+[project]
+name = "sku-demand-forecasting-engine"
+version = "0.5.0"
+description = "Production-grade SKU-level demand forecaster. Generates 850,000 SKU x day observations, trains an XGBoost direct multi-horizon model alongside Prophet baselines, and reports MAPE / WAPE / sMAPE / coverage at H=1/7/14/28 horizons."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Vineetha Rangineni" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyarrow>=14.0",
+    "scipy>=1.11",
+    "scikit-learn>=1.3",
+    "xgboost>=2.0",
+    "matplotlib>=3.8",
+    "typer>=0.9",
+    "rich>=13.7",
+    "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4", "mypy>=1.8", "pandas-stubs"]
+
+[project.scripts]
+sdf = "sdf.cli.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sdf"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "TID", "PT"]
+ignore = ["B008"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

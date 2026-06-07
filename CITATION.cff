@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: sku-demand-forecasting-engine
+message: "Production-grade SKU-level demand forecaster benchmarking baselines vs XGBoost."
+authors: [{family-names: "Rangineni", given-names: "Vineetha"}]
+date-released: "2025-02-14"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Vineetha16062001/sku-demand-forecasting-engine"
+keywords: ["demand-forecasting", "retail-analytics", "xgboost", "time-series"]

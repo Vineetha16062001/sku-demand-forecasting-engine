@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/vineetha-portfolio/projects/sku-demand-forecasting-engine/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/vineetha-portfolio/projects/sku-demand-forecasting-engine
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 16 items
+
+tests/test_baselines.py::test_naive_last7_returns_result PASSED          [  6%]
+tests/test_baselines.py::test_seasonal_naive_runs PASSED                 [ 12%]
+tests/test_baselines.py::test_ewma_4wk_runs PASSED                       [ 18%]
+tests/test_data.py::test_deterministic[11] PASSED                        [ 25%]
+tests/test_data.py::test_deterministic[17] PASSED                        [ 31%]
+tests/test_data.py::test_deterministic[23] PASSED                        [ 37%]
+tests/test_data.py::test_panel_size_matches_spec PASSED                  [ 43%]
+tests/test_data.py::test_columns_present PASSED                          [ 50%]
+tests/test_data.py::test_no_negative_demand PASSED                       [ 56%]
+tests/test_data.py::test_promo_rate_roughly_matches PASSED               [ 62%]
+tests/test_features.py::test_lag_features_lengths PASSED                 [ 68%]
+tests/test_features.py::test_rolling_features_present PASSED             [ 75%]
+tests/test_features.py::test_calendar_adds_columns PASSED                [ 81%]
+tests/test_features.py::test_feature_columns_consistent PASSED           [ 87%]
+tests/test_features.py::test_fill_lag_nans_clears_floats PASSED          [ 93%]
+tests/test_runner.py::test_runner_smoke_skip_xgb PASSED                  [100%]
+
+============================== 16 passed in 1.82s ==============================

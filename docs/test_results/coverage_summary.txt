@@ -1,0 +1,25 @@
+................                                                         [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                           Stmts   Miss  Cover
+--------------------------------------------------
+src/sdf/__init__.py                1      0   100%
+src/sdf/bench/__init__.py          0      0   100%
+src/sdf/bench/sweep.py            14      1    93%
+src/sdf/cli/__init__.py            0      0   100%
+src/sdf/cli/main.py               20     20     0%
+src/sdf/data/__init__.py           0      0   100%
+src/sdf/data/generate.py          29      0   100%
+src/sdf/features/__init__.py       0      0   100%
+src/sdf/features/build.py         27      0   100%
+src/sdf/models/__init__.py         0      0   100%
+src/sdf/models/baselines.py       45      0   100%
+src/sdf/models/xgb_direct.py      28     20    29%
+src/sdf/runner.py                 22      0   100%
+src/sdf/types.py                  25      0   100%
+src/sdf/viz/__init__.py            0      0   100%
+src/sdf/viz/charts.py            106      0   100%
+--------------------------------------------------
+TOTAL                            317     41    87%
+16 passed in 2.24s
